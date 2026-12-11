@@ -277,7 +277,8 @@ footer a {
   border-radius: 0;
   font-size: 1.50rem;
   font-family: var(--font-body);
-  min-width: 200px;
+  width: 500px;
+  max-width: device-width;
 }
 
 .btn-st-order {
