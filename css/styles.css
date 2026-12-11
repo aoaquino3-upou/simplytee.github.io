@@ -266,18 +266,20 @@ footer a {
   padding: 0.2rem 0.5rem;
   font-family: var(--font-body);
   font-weight: 700;
-  font-size : 1.50rem;
-  min-width: 200px;
+  font-size: 1.50rem;
+  width: 200px;
+  max-width: device-width;
 }
 
 .st-qty {
   background-color: var(--st-yellow);
   border: var(--st-border);
   padding: 1rem 1rem;
+  margin: 10px;
   border-radius: 0;
   font-size: 1.50rem;
   font-family: var(--font-body);
-  width: 500px;
+  width: 200px;
   max-width: device-width;
 }
 
@@ -291,6 +293,7 @@ footer a {
   font-size: 1.50rem;
   text-transform: uppercase;
   padding: 1rem 3rem;
+  margin: 10px;
 }
 
 .btn-st-order:hover {
