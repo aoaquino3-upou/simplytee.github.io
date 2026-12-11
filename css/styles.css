@@ -248,6 +248,8 @@ footer a {
 .about-img {
   border: var(--st-border);
 }
+
+
 /* ===== Solo Product Pages ===== */
 .product-img {
   width: 100%;
@@ -265,7 +267,7 @@ footer a {
   font-family: var(--font-body);
   font-weight: 700;
   font-size : 1.50rem;
-  min-width: 500px;
+  min-width: 200px;
 }
 
 .st-qty {
